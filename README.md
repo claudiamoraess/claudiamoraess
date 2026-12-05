@@ -14,23 +14,14 @@
 ### Stacks:
 <div data-importer="techs" align="center">
   <img src="https://skillicons.dev/icons?i=html" height="40" alt="nextjs logo"  />
-  <img width="12" />
   <img src="https://skillicons.dev/icons?i=css" height="40" alt="graphql logo"  />
-  <img width="12" />
   <img src="https://skillicons.dev/icons?i=js" height="40" alt="nestjs logo"  />
-  <img width="12" />
   <img src="https://skillicons.dev/icons?i=ts" height="40" alt="python logo"  />
-  <img width="12" />
   <img src="https://skillicons.dev/icons?i=nodejs" height="40" alt="python logo"  />
-  <img width="12" />
   <img src="https://skillicons.dev/icons?i=py" height="40" alt="python logo"  />
-  <img width="30" />
   <img src="https://skillicons.dev/icons?i=mongo" height="40" alt="python logo" />
-  <img width="30" />
   <img src="https://skillicons.dev/icons?i=sklearn" height="40" alt="python logo" />
-  <img width="30" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="40" alt="git logo" />
-  <img width="0" />
   <img src="https://skillicons.dev/icons?i=github" height="40" alt="python logo"  />
   <img src="https://skillicons.dev/icons?i=vscode" height="40" alt="python logo"  />
 
