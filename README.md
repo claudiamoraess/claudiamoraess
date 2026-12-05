@@ -7,10 +7,11 @@
 </div>
 <img align="center" alt="" src="./src/header-gif.gif">
 
+---
+<div align="center"> <h4> ✨ Desenvolvedora Junior | Python & JavaScript</h4> </div>
 
-<div align="center"> <h4> ✨ Desenvolvedora Junior | Python & JavaScript </h4> </div>
-
-### My Stack:
+---
+### Stacks:
 <div data-importer="techs" align="center">
   <img src="https://skillicons.dev/icons?i=html" height="40" alt="nextjs logo"  />
   <img width="12" />
@@ -18,31 +19,96 @@
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=js" height="40" alt="nestjs logo"  />
   <img width="12" />
+  <img src="https://skillicons.dev/icons?i=ts" height="40" alt="python logo"  />
+  <img width="30" />
+  <img src="https://skillicons.dev/icons?i=nodejs" height="40" alt="python logo"  />
+  <img width="30" />
   <img src="https://skillicons.dev/icons?i=py" height="40" alt="python logo"  />
-  <img width="12" />
+  <img width="30" />
+  <img src="https://skillicons.dev/icons?i=mongo" height="40" alt="python logo" />
+  <img width="30" />
+  <img src="https://skillicons.dev/icons?i=sklearn" height="40" alt="python logo" />
+  <img width="30" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="40" alt="git logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" height="40" alt="mysql logo" />
-  <img width="12" />
+  <img width="0" />
+  <img src="https://skillicons.dev/icons?i=github" height="40" alt="python logo"  />
+  <img src="https://skillicons.dev/icons?i=vscode" height="40" alt="python logo"  />
 
 </div>
 
+<br>
+
+---
+<h2> Sobre mim: </h2>
+  const Cláudia = {
+
+    nome: "Cláudia",
+
+    idade: 18,
+
+    função: Estudante de Programação,
+  
+  certificados: {
+
+    SENAI: Programação em Python
+    SENAI: Programação em Python para Data Science
+
+  },
+
+  foco: [
+    "Python",
+    "JavaScript",
+    "React",
+    "IAs"
+  ]
+  
+  }
 
 
-<h2> Sobre mim </h2>
-<p align="center"> Me chamo Cláudia e tenho 17 anos. Sou estudante de terceiro ano do ensino médio, aos finais de semana faço cursos no SENAI de Guarulhos onde busco aperfeiçoamento em linguagens de programação. 
-Estou constantemente atualizando meus conhecimentos e buscando novos desafios na área de tecnologia. Tenho paixão por aprender e quero aplicar meus conhecimentos para criar soluções inovadoras.
+---
+<h2> Projetos 💡 </h2>
 
-<h4> Highlights </h4>
+|  Projeto |  Sobre |
+|---|---|
+|✨**Planner**  | Planner desenvolvido em interface web para estudantes que necessitam de organização em seus estudos|
+|**Mandarim**| Projeto web desenvolvido para ensinar mandarim de formal fácil e eficiente |
+---
+<br>
 
-✨Participação no evento Google - Mind The Gap 2026
+---
+<h2> Trajetória </h2>
 
-✨ - Projeto de jogo em PyGame em andamento <br>
-✨ - Certificado de Programação em Python <br>
-✨ - Certificado de Programação em Python para Data Science
+Desde criança me perguntava como as coisas apareciam nas telas. Hoje, procuro entender tudo por de trás de cada sistema e seus códigos.
+
+Alimento minha curiosidade com projetos, estudos e participações, exploro desenvolvimento full-stack e participo de eventos como: Mind The Gap 2026(Google).
+Meu objetivo é continuar evoluindo na área de tecnologia e me consolidar cada vez mais em bases sólidas de aprendizado.
+
+Além da tecnologia, tenho prazer em estudar **Idiomas e desenvolvimento pessoal** e usar minha criatividade na rotina com diferentes hobbies.
+<br>
+
+---
+
+```bash
+╭────────────────────────────────╮
+│    <h2> 🤖 Objetivos </h2>     │
+╰────────────────────────────────╯
+
+Inicializando progresso...
+
+██████████████████▯▯▯ 90%
+
+✔ Continuar aprendendo
+✔ Criar projetos próprios
+✔ Construir meu portfólio
+◻ Aprofundamento Full-stack
+◻ Formação em Ciêcias da computação
+
+STATUS: Aprendendo → Criando → Melhorando
+```
 
 
-<h3 align="center">Connect with me!</h3>
+<br>
+<h3 align="center">Conecte-se comigo!</h3>
 
 
 <div data-importer="socials" align="center">
